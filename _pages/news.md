@@ -16,13 +16,8 @@ Sumeet joins the editorial team of *npj Regenerative Medicine* as Associate Edit
 
 ---
 
-Two In Preprints articles written by Ishika Jain and our undergraduates Aishani Bhowmik and Vani Dembla are published in *Development*.
+The lab receives an ICMR ANVESHAN Small Extramural Grant for the project *Spatial Zonation of Transposable Element Expression in Liver Fibrosis (DISHA-TE: Directional Investigation of Spatial Heterogeneity in Activity of Transposable Elements)*. The project is led by Dr Anurag Kumar Tiwari (PI), with Sumeet as Co-PI.
 
-![In preprints – connecting genotype to phenotype in cavefish eye degeneration](https://journals.biologists.com/dev/article/153/14/dev205903/372235/In-preprints-connecting-genotype-to-phenotype-in)  
-![In preprints - emerging role of circadian rhythms in refractive development and early-life immune regulation](https://doi.org/10.1242/dev.206127)  
-  
-
----
 
 ##### October
 
@@ -33,6 +28,13 @@ The lab participates in the 6th Indian Zebrafish Investigators' Meeting (IZIM 20
 ---
 
 The lab receives the Advanced Research Grant (ARG) from ANRF, with a funding of ₹9.5 crore, to investigate multi-organ aging trajectories in metabolic disorders through the AMRITA project.
+
+---
+
+Two In Preprints articles written by Ishika Jain and our undergraduates Aishani Bhowmik and Vani Dembla are published in *Development*. The articles highlight emerging research on cavefish eye degeneration and the role of circadian rhythms in refractive development and early-life immune regulation.
+
+- [In preprints – connecting genotype to phenotype in cavefish eye degeneration](https://doi.org/10.1242/dev.205903) — Ishika Jain, Aishani Bhowmik and Sumeet Pal Singh.
+- [In preprints – emerging role of circadian rhythms in refractive development and early-life immune regulation](https://doi.org/10.1242/dev.206127) — Ishika Jain, Vani Dembla and Sumeet Pal Singh.
 
 ---
 
@@ -54,13 +56,13 @@ The lab welcomes Class 9 and 10 students from Prakriti School for an educational
 
 ##### July
 
-Sumeet co-organizes the 11th Hands-on Epigenetics Workshop at Shiv Nadar Institution of Eminence, held from 13–17 July. 
+Sumeet co-organizes the 1st Hands-on Epigenetics Workshop at Shiv Nadar Institution of Eminence. 
 
 ![EpigeneticsWorkshop2026](/images/news/2026/July_EpigeneticsWorkshop2026.jpeg "EpigeneticsWorkshop2026")
 
 ---
 
-Sumeet presents a short research talk at the ANRF Research X Conclave, organised at Shiv Nadar University on 30 July 2026. The conclave brings together researchers and delegates to showcase their work and engage with the research community.
+Sumeet presents a short research talk at the ANRF Research X Conclave, organised at Shiv Nadar University. The conclave brings together researchers and delegates to showcase their work and engage with the research community.
 
 ![ANRFResearchX2026](/images/news/2026/July_ANRFResearchX2026.jpeg "ANRF Research X Conclave 2026")
 
