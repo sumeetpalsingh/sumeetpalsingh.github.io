@@ -6,6 +6,66 @@ featured_image: /images/covers/FishStages.jpg
 ---
 #### 2026
 
+##### November
+
+Sumeet is recommended for the DBT/Wellcome Trust India Alliance Basic Intermediate Fellowship.
+
+---
+
+Sumeet joins the editorial team of *npj Regenerative Medicine* as Associate Editor.
+
+---
+
+Two In Preprints articles written by Ishika Jain and our undergraduates Aishani Bhowmik and Vani Dembla are published in *Development*.
+
+![In preprints – connecting genotype to phenotype in cavefish eye degeneration](https://journals.biologists.com/dev/article/153/14/dev205903/372235/In-preprints-connecting-genotype-to-phenotype-in)  
+![In preprints - emerging role of circadian rhythms in refractive development and early-life immune regulation](https://doi.org/10.1242/dev.206127)  
+  
+
+---
+
+##### October
+
+The lab participates in the 6th Indian Zebrafish Investigators' Meeting (IZIM 2026), held from 2–4 October at CSIR-Institute of Genomics and Integrative Biology (CSIR-IGIB), New Delhi.
+
+![IZIM2026](/images/news/2026/Oct_IZIM2026.jpeg "IZIM2026")
+
+---
+
+The lab receives the Advanced Research Grant (ARG) from ANRF, with a funding of ₹9.5 crore, to investigate multi-organ aging trajectories in metabolic disorders through the AMRITA project.
+
+---
+
+##### September
+
+Sumeet is invited to speak at the Indo-French Workshop organised by the Institute of Liver and Biliary Sciences (ILBS) and the InFLiMeN initiative. He presents on genetic mosaics in zebrafish and their role in injury, inflammation and cancer.
+
+![IndoFrench2026](/images/news/2026/September_IndoFrench2026.jpeg "IndoFrench2026")
+
+---
+
+##### August
+
+The lab welcomes Class 9 and 10 students from Prakriti School for an educational visit to Shiv Nadar Institution of Eminence, including a visit to the animal house.
+
+![PrakritiSchool2026](/images/news/2026/Aug_PrakritiSchool2026.jpeg "PrakritiSchool2026")
+
+---
+
+##### July
+
+Sumeet co-organizes the 11th Hands-on Epigenetics Workshop at Shiv Nadar Institution of Eminence, held from 13–17 July. 
+
+![EpigeneticsWorkshop2026](/images/news/2026/July_EpigeneticsWorkshop2026.jpeg "EpigeneticsWorkshop2026")
+
+---
+
+Sumeet presents a short research talk at the ANRF Research X Conclave, organised at Shiv Nadar University on 30 July 2026. The conclave brings together researchers and delegates to showcase their work and engage with the research community.
+
+![ANRFResearchX2026](/images/news/2026/July_ANRFResearchX2026.jpeg "ANRF Research X Conclave 2026")
+
+---
+
 ##### January
 
 Gabriel Garnik Hovhannisyan gave a talk at the Cellular and Molecular Mechanisms of Development and Regeneration (CMMDR) 2026 held at Shiv Nadar Institution of Eminence, India. He was one of the winners of the best talk award! Great job!  
